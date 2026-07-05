@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "dgSpecHash": "StyOgTP511g=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ai-Over\\.gemini\\antigravity\\scratch\\Viewer3D\\Viewer3D.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\hardcodet.notifyicon.wpf\\1.1.0\\hardcodet.notifyicon.wpf.1.1.0.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\8.0.0\\microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\microsoft.web.webview2\\1.0.2592.51\\microsoft.web.webview2.1.0.2592.51.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\system.text.json\\8.0.0\\system.text.json.8.0.0.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512",
+    "C:\\Users\\Ai-Over\\.nuget\\packages\\system.valuetuple\\4.5.0\\system.valuetuple.4.5.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Le package 'System.Text.Json' 8.0.0 présente une vulnérabilité de gravité élevé(e) connue, https://github.com/advisories/GHSA-8g4q-xg66-9fp4.",
+      "projectPath": "C:\\Users\\Ai-Over\\.gemini\\antigravity\\scratch\\Viewer3D\\Viewer3D.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Ai-Over\\.gemini\\antigravity\\scratch\\Viewer3D\\Viewer3D.csproj",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net48",
+        "net48/win-x86"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Le package 'System.Text.Json' 8.0.0 présente une vulnérabilité de gravité élevé(e) connue, https://github.com/advisories/GHSA-hh2w-p6rv-4g7w.",
+      "projectPath": "C:\\Users\\Ai-Over\\.gemini\\antigravity\\scratch\\Viewer3D\\Viewer3D.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Ai-Over\\.gemini\\antigravity\\scratch\\Viewer3D\\Viewer3D.csproj",
+      "libraryId": "System.Text.Json",
+      "targetGraphs": [
+        "net48",
+        "net48/win-x86"
+      ]
+    }
+  ]
+}

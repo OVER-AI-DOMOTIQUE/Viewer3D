@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visionneuse 3D</title>
+  <link rel="stylesheet" href="style.css?v=5">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/fflate@0.7.4/umd/index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/3MFLoader.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Fichiers</h2>
+        <button id="btn-settings" class="icon-btn" title="Paramètres">⚙️</button>
+      </div>
+      <div class="folder-selector">
+        <span id="current-folder-path">Aucun dossier</span>
+        <button id="btn-change-folder">Changer</button>
+      </div>
+      <div id="file-tree" class="file-tree">
+        <p class="empty-state">Sélectionnez un dossier pour voir les fichiers STL/SVG.</p>
+      </div>
+    </aside>
+    
+    <main class="main-content">
+      <div id="viewer-container" class="viewer-container">
+        <div id="placeholder" class="placeholder">
+          <p>Sélectionnez un fichier STL ou SVG pour le visualiser</p>
+        </div>
+      </div>
+      
+      <div id="file-actions" class="file-actions hidden">
+        <span id="current-filename"></span>
+        <button id="btn-open-cura" class="action-btn">Ouvrir dans Cura</button>
+      </div>
+    </main>
+  </div>
+
+  <div id="modal-settings" class="modal hidden">
+    <div class="modal-content">
+      <h2>Paramètres</h2>
+      
+      <div class="form-group">
+        <label>Chemin exécutable Cura :</label>
+        <div class="input-group">
+          <input type="text" id="input-cura" value="C:\Program Files\UltiMaker Cura 5.13.0\UltiMaker-Cura.exe">
+        </div>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="check-enable-tray" checked>
+        <label for="check-enable-tray">Activer le Tray (Ne pas quitter à la fermeture)</label>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="check-autostart">
+        <label for="check-autostart">Démarrer avec Windows</label>
+      </div>
+      
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="check-tray-start">
+        <label for="check-tray-start">Démarrer réduit dans le Tray (Nécessite Tray activé)</label>
+      </div>
+      
+      <div class="modal-actions">
+        <button id="btn-close-settings">Annuler</button>
+        <button id="btn-save-settings" class="primary">Sauvegarder</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=5"></script>
+</body>
+</html>
